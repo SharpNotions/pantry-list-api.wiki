@@ -18,3 +18,4 @@
 #### Cons
 * How to deal with removing an item from the list? (Maybe each person has one downvote per item)
 * Maybe too simple
+* Requires voting record to be public to verify integrity of the system 
