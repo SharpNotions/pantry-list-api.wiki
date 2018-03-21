@@ -1,5 +1,3 @@
-# Voting Mechanism Proposals
-
 ## List length threshold
 ### Summary
 * A list is considered complete when it has 10 items.
