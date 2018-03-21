@@ -11,7 +11,7 @@
 
 ### Pros & Cons
 #### Pros
-* Solves the issue of specificity: If Adam adds **pretzels** to the list, but Phill wants **Synders Pretzels** specifically, then Phill can add **Synder's Pretezels** to the list and Adam can add his vote to that item, since it's a new item. 
+* Solves the issue of specificity: If Adam adds **pretzels** to the list, but Phill wants **Snyders Pretzels** specifically, then Phill can add **Snyder's Pretezels** to the list and Adam can add his vote to that item, since it's a new item. 
 * Relatively simple
 * Prevents us from having to specify a reload period. ie. If greg buys 4 out of the 10 items on the list, then he would mark those 4 items as purchased and 4 new items would be added if they have at least 3 votes. We don't have to reset the number of votes each person has. 
 
