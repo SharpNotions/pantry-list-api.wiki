@@ -16,5 +16,5 @@
 * Prevents us from having to specify a reload period. ie. If greg buys 4 out of the 10 items on the list, then he would mark those 4 items as purchased and 4 new items would be added if they have at least 3 votes. We don't have to reset the number of votes each person has. 
 
 #### Cons
-* How to deal with removing an item from the list?
+* How to deal with removing an item from the list? (Maybe each person has one downvote per item)
 * Maybe too simple
